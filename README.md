@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Skill Aggregator
 
-## Getting Started
+A modular Markdown skill builder. Store reusable pieces of Markdown—such as guardrails, personas, contexts, and output formats—and compose complete skills by plugging them together using <block_slug> tags.
 
-First, run the development server:
+Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Reusable Block Library: Create, edit, categorize, and search modular Markdown blocks for reuse across multiple skills.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Modular Skill Composition: Write skills in Markdown and plug in existing blocks like puzzle pieces using <slug> tags.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Live Compilation & Preview: See the assembled skill update in real time, with both raw Markdown and rendered views.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Selective Tag Replacement: Resolves only tags matching your saved blocks, keeping any other XML or HTML tags intact.
 
-## Learn More
+Saved Skills & Blocks: Keep your reusable pieces and assembled skills stored and ready to edit whenever needed.
 
-To learn more about Next.js, take a look at the following resources:
+User Accounts: Authenticated access with each user's blocks and skills isolated in their own workspace.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Quick Export: Copy the compiled skill to the clipboard or download it directly as a .md file.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is licensed under the MIT License.
