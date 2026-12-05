@@ -1,23 +1,38 @@
-Skill Aggregator
+# Skill Aggregator
 
-A modular Markdown skill builder. Store reusable pieces of Markdown—such as guardrails, personas, contexts, and output formats—and compose complete skills by plugging them together using <block_slug> tags.
+Build reusable, composable AI skills in Markdown.
 
-Features
+Skill Aggregator is a modular Markdown skill builder where you create reusable blocks (guardrails, personas, contexts, formats) and compose complete skills using tag-based placeholders like `<block_slug>`.
 
-Reusable Block Library: Create, edit, categorize, and search modular Markdown blocks for reuse across multiple skills.
+## Why Skill Aggregator
 
-Modular Skill Composition: Write skills in Markdown and plug in existing blocks like puzzle pieces using <slug> tags.
+Writing large prompts repeatedly is slow and hard to maintain. Skill Aggregator helps you:
 
-Live Compilation & Preview: See the assembled skill update in real time, with both raw Markdown and rendered views.
+- Reuse building blocks across multiple skills
+- Keep your prompt structure consistent
+- Preview compiled results instantly
+- Export clean, final Markdown in one click
 
-Selective Tag Replacement: Resolves only tags matching your saved blocks, keeping any other XML or HTML tags intact.
+## Core Features
 
-Saved Skills & Blocks: Keep your reusable pieces and assembled skills stored and ready to edit whenever needed.
+- Reusable Block Library: Create, edit, categorize, and search reusable Markdown blocks
+- Modular Skill Composition: Assemble full skills using placeholder tags such as `<slug>`
+- Live Compilation and Preview: View compiled output in both raw Markdown and rendered modes
+- Selective Tag Replacement: Only known saved tags are replaced; other XML and HTML tags remain untouched
+- Saved Skills and Blocks: Persist and revisit your authored content at any time
+- User Accounts: Isolated workspaces per user with authenticated access
+- Quick Export: Copy compiled output or download it as a `.md` file
 
-User Accounts: Authenticated access with each user's blocks and skills isolated in their own workspace.
+## How It Works
 
-Quick Export: Copy the compiled skill to the clipboard or download it directly as a .md file.
+```mermaid
+flowchart LR
+	A[Create markdown blocks] --> B[Write skill template with tags]
+	B --> C[Compile skill]
+	C --> D[Preview output]
+	D --> E[Copy or download final markdown]
+```
 
-License
+## License
 
-This project is licensed under the MIT License.
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
